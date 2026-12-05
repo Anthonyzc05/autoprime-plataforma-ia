@@ -267,7 +267,7 @@ select,input{font:inherit;width:100%;padding:9px 10px;border:1.5px solid #8C959C
 .flota-card{text-align:center;text-decoration:none;padding:8px 8px 18px;border-radius:10px}
 .flota-card:hover{background:#fff}
 .flota-photo{aspect-ratio:4/3;background:none!important}
-.flota-photo img{object-fit:contain}
+.flota-photo img{object-fit:contain;mix-blend-mode:multiply}
 .flota-photo.has-fallback{display:grid;place-items:center}
 .carart{width:88%;height:auto}
 .flota-card h3{font-size:20px;font-weight:800;margin:6px 0 2px}
