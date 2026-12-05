@@ -1,0 +1,19 @@
+Pon aqui tus fotos (JPG). Si falta alguna, la pagina muestra un fondo de respaldo y no se rompe.
+
+hero.jpg        Portada (horizontal, 1920x1080 o mas; autos o sala de exhibicion)
+tasacion.jpg    Tarjeta "Tasa tu auto"          (4:3, ~1000x750)
+credito.jpg     Tarjeta "Credito vehicular"     (4:3)
+inventario.jpg  Tarjeta "Inventario"            (4:3)
+ventas.jpg      Tarjeta "Equipo comercial"      (4:3)
+sedes.jpg       Franja de sedes                 (horizontal, 1600x700)
+
+Consejo: comprimelas (tinypng.com) para que pesen menos de 300 KB cada una.
+Usa fotos propias o libres de derechos (por ejemplo Unsplash/Pexels).
+
+--- Fotos nuevas (portada estilo catalogo) ---
+flota-hatchback.png, flota-sedan.png, flota-suv.png, flota-pickup.png
+   Autos RECORTADOS con fondo transparente (PNG, 4:3, ~900x675), vista 3/4 frontal.
+   Si faltan, se muestra una silueta dibujada.
+galeria1.jpg ... galeria4.jpg
+   Mosaico "Asi trabajamos": detalles (faro, rueda, interior, familia). Horizontal 3:2, ~900x600.
+Para recortar fondos gratis: remove.bg o la herramienta "Quitar fondo" de Canva.
