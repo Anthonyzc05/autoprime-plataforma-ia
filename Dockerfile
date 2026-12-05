@@ -1,5 +1,6 @@
 # ---------- Etapa 1: entrena los modelos dentro de la imagen ----------
 FROM python:3.12-slim AS trainer
+ENV LOKY_MAX_CPU_COUNT=1
 WORKDIR /app/backend
 COPY backend/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt

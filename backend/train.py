@@ -1,6 +1,8 @@
 """Entrena los 5 modelos de AutoPrime Perú y guarda: models/*.joblib + models/metadata.json
 Uso:  python generate_data.py && python train.py
 """
+import os
+os.environ.setdefault("LOKY_MAX_CPU_COUNT", "1")
 import json, platform, time, warnings
 from datetime import datetime, timezone
 from pathlib import Path
