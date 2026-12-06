@@ -237,3 +237,5 @@ def asistente(q: AsistenteIn):
     if has("langchain", "llm", "ia generativa"):
         return {"respuesta": "Este asistente responde con reglas sobre la metadata de los modelos. Para un asistente con LLM real se integraría LangChain con una API key (p. ej. de Anthropic), usando estos mismos endpoints como herramientas.", "ir_a": None}
     return {"respuesta": "Puedo contarte sobre: precios, crédito (apto/no apto), rotación de inventario, intención de compra, segmentos de clientes o la fiabilidad de los modelos. ¿Qué te interesa?", "ir_a": None}
+from app.auth import router as auth_router
+app.include_router(auth_router)

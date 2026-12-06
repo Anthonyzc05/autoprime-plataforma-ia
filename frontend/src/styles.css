@@ -287,3 +287,35 @@ select,input{font:inherit;width:100%;padding:9px 10px;border:1.5px solid #8C959C
   .m1{grid-column:1;grid-row:2}.m2{grid-column:2;grid-row:2}.m3{grid-column:1;grid-row:3}.m4{grid-column:2;grid-row:3}
 }
 @media (max-width:620px){.topcta{display:none}.flota-grid{gap:4px}}
+.topright { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+.topuser { color: #fff; font-weight: 600; }
+button.topcta { background: transparent; color: inherit; font: inherit; cursor: pointer; }
+
+.authcard {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 28px;
+  background: #fff;
+  border: 2px solid #111418;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.authcard label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+.authcard input {
+  padding: 10px 12px;
+  border: 2px solid #111418;
+  border-radius: 8px;
+  font: inherit;
+}
+.linkbtn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+  color: inherit;
+}
